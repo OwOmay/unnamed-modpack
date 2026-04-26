@@ -1,0 +1,13 @@
+name = "Cape Provider"
+filename = "cape-provider-5.3.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/orXAsira/versions/gHvCxQqB/cape-provider-5.3.1.jar"
+hash-format = "sha512"
+hash = "6ced36aea5a0bb1d1fb7e41dff09099f3d8f907fd7726419b3ca9d8119113ff5283d39b1ba1f8cf8de22e2a0d3061dd680e4352b9d281871f9513bd4f54e8ea1"
+
+[update]
+[update.modrinth]
+mod-id = "orXAsira"
+version = "gHvCxQqB"
