@@ -30,11 +30,6 @@ hash = "3d368f9b35d7824282bd8f988cfa678c22dcdb82bb26c4565398f01f91820f31"
 metafile = true
 
 [[files]]
-file = "mods/bluemap.pw.toml"
-hash = "a357b9e8dce82cf814ad55fd96326e3bf4480e804366c1938fa9c5542b112e92"
-metafile = true
-
-[[files]]
 file = "mods/borderless-mining-updated.pw.toml"
 hash = "a8ce02eed00f3aed3f53466a4b24cc1ec2ebafa23a85545f0788751a0a5a2b08"
 metafile = true
