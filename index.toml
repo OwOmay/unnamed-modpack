@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/inventoryprofilesnext/inventoryprofiles.json"
+hash = "cdb453e7a9b3c758f1683debd7f6b925145261642fe124144f14908d031fa2bf"
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "2d3b1944bc7916b8e57460d7eb342c73566e15393ddb6483c71f2336bab6200c"
 metafile = true
@@ -309,6 +313,10 @@ metafile = true
 file = "mods/zoomify.pw.toml"
 hash = "f27f5b486c792c796e451515c85b39b48c10840cfbec7f8632ed6c2643edde1e"
 metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "2d1c32afebea9aeab739553da8f4e8fd6a8f4fb37aa31685b0da86ffc384e5e1"
 
 [[files]]
 file = "resourcepacks/chat-reporting-helper.pw.toml"
