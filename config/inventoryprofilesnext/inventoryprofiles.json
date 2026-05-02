@@ -1,8 +1,25 @@
 {
+    "Features": {
+        "highlight_foused_items": {
+            "value": false
+        }
+    },
     "ModSettings": {
-        "first_run": false
+        "first_run": false,
+        "highlight_foused_items": {
+            "value": false
+        }
+    },
+    "GuiSettings": {
+        "continuous_crafting_saved_value": false
     },
     "AutoRefillSettings": {
-        "tool_damage_threshold": 0
+        "tool_damage_threshold": 0,
+        "auto_refill_enable_indicator_icons": {
+            "value": false
+        },
+        "auto_refill_enable_horbar_indicator_icons": {
+            "value": false
+        }
     }
 }

@@ -1,8 +1,12 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/flashback/flashback.json"
+hash = "cb0d5522669db6f6918f73fc0f1e7dd1771cf9afbbf096938a35f3bce43c4ce0"
+
+[[files]]
 file = "config/inventoryprofilesnext/inventoryprofiles.json"
-hash = "cdb453e7a9b3c758f1683debd7f6b925145261642fe124144f14908d031fa2bf"
+hash = "a429d2662859d3a57544b3a5c380fa9cda6346275e8956a67217de5a570d3712"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -16,7 +20,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-block-entities.pw.toml"
-hash = "56ab33230daa33839c1aca1c6c71ffdda1e4794ebcbcb2bc15fcd51a6a44df99"
+hash = "70840a6fafda10a17218ed11bfb2574af2d7ac06c3ce8f611e7d41517783be26"
 metafile = true
 
 [[files]]
@@ -35,13 +39,8 @@ hash = "a8ce02eed00f3aed3f53466a4b24cc1ec2ebafa23a85545f0788751a0a5a2b08"
 metafile = true
 
 [[files]]
-file = "mods/c2me-fabric.pw.toml"
-hash = "6b306404c910f6910bb704132f724f62bb78594e281755b8d3125fe14bce349b"
-metafile = true
-
-[[files]]
 file = "mods/cape-provider.pw.toml"
-hash = "a0e3ff3edd19c4768a60a884ce87e5ab6f1c30f5a8dfb0218f147bbaa8b1b64e"
+hash = "9a1cde499d2e02d8e2fefe3145284f6a66c23745845e5f33b8c3e5fbc6e0d711"
 metafile = true
 
 [[files]]
@@ -111,7 +110,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "1b7dddabe21e51ddc2a0f1a304523089c4aa80dfe03d1921fdb6847a9a7f1065"
+hash = "f88b106c6c7500d912c11c973d9c124d52b1577c52630c282720367312452d24"
 metafile = true
 
 [[files]]
@@ -156,7 +155,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "c9a661d4865d0ba5d2b6356141c6e7ad6246586aa5224d482c23bf309b6bdc3a"
+hash = "45db1736aeee554d2db425ad7da44c2d19ab30920d406816b93c34ab7dfe568a"
 metafile = true
 
 [[files]]
@@ -261,7 +260,7 @@ metafile = true
 
 [[files]]
 file = "mods/scribble.pw.toml"
-hash = "6b1f921e65668d5fb60a0c0e0a679ce3d39a2bf96f06e0f000769ddc4c5697d6"
+hash = "28409fa4f94e62805ae84470ac9583663c4a72f2809db252ef4baee83fc2a939"
 metafile = true
 
 [[files]]
@@ -276,7 +275,7 @@ metafile = true
 
 [[files]]
 file = "mods/skyboxify.pw.toml"
-hash = "b11c6298348f1482fe5c3157cced8d0e58e66404b2f3a38ef1177d1d1b89a3aa"
+hash = "20257162650c1b71e2967f6bfb92c28f32e810d666837fdcf9240474559f8d96"
 metafile = true
 
 [[files]]
@@ -311,7 +310,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "2d1c32afebea9aeab739553da8f4e8fd6a8f4fb37aa31685b0da86ffc384e5e1"
+hash = "dcb1f49cea3a96b09266861c27fb0126fe962cd1d69d8ed5b8f186671f996b72"
 
 [[files]]
 file = "resourcepacks/chat-reporting-helper.pw.toml"
