@@ -1,12 +1,12 @@
 name = "Unnamed Modpack"
 author = "OwOmay"
-version = "1.0.2"
+version = "1.0.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "fd3d3e4f1b2a330b9a4a03ba8ffd07eafc1547f60ff6667157832be5a0a0e1ed"
+hash = "602588033e28b3bffdf9abc22ea7eea649a1bf133782ec307862bd902d49bb86"
 
 [versions]
 fabric = "0.19.2"
