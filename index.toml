@@ -1,8 +1,32 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/crash_assistant/config.toml"
+hash = "103ff88ff4b05286ffbb03e26d64eac4eb5eaeb339af296b5e67b92f3c7fe0a1"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/README.md"
+hash = "943e1c3672b8a03f27519b357091133205119c7b3db2fcc4c25b597cabf8926d"
+
+[[files]]
+file = "config/crash_assistant/mocha.theme.json"
+hash = "b213ce305d6660b2c167f8d2e45fc582ee77f24b808e345f1dc1c7eef9c621da"
+
+[[files]]
+file = "config/crash_assistant/modlist.json"
+hash = "d53312058606eca3997ef7fa9fb607fb6cec7d8474e16e628e1b2a71f2fb1a6b"
+
+[[files]]
+file = "config/crash_assistant/scripts/log_analysis/example.jexl"
+hash = "adde7e5e42b9d716f14a9bc49797999a21a0ee05cc67e71410a232f830115b3b"
+
+[[files]]
+file = "config/crash_assistant/scripts/startup/example.jexl"
+hash = "346378f04a9e7319cdcb405fad82d6e7f1b36b39e0e4129c00a226b49f41cf37"
+
+[[files]]
 file = "config/fancymenu/assets/splashes.txt"
-hash = "6a5caa91e9d9ece1749a58821c67f1219e92802dba1bcb988d0131b7dd803180"
+hash = "99f996d5476a17436dd9627e3cbe4b485fdffd9ccbe113c506defb9a1bf05d80"
 
 [[files]]
 file = "config/fancymenu/assets/unnamed.png"
@@ -14,7 +38,7 @@ hash = "b16a1fbade8ab623f0a50a7d4657f8390ea4518bcc202f9fc011d6e5faf14db8"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "b23871031f63fc0e347ddb65ce1a53b1b16bf07966a7e23fb52267db425684b9"
+hash = "7b36abdc81125a7099e84817cb795f2316ddd2d9edc209b71ba0f271a4df7e69"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -27,6 +51,11 @@ hash = "cb0d5522669db6f6918f73fc0f1e7dd1771cf9afbbf096938a35f3bce43c4ce0"
 [[files]]
 file = "config/inventoryprofilesnext/inventoryprofiles.json"
 hash = "a429d2662859d3a57544b3a5c380fa9cda6346275e8956a67217de5a570d3712"
+
+[[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "8c8f44ed74ea93a496ac1d476ab71b59b0b15a780d5ab60e5559ef637105ee6d"
+metafile = true
 
 [[files]]
 file = "mods/animaticarefabricated.pw.toml"
@@ -65,7 +94,7 @@ metafile = true
 
 [[files]]
 file = "mods/cape-provider.pw.toml"
-hash = "b4cfd65678e2d07489b41aefc2e126baad29deb4b7e093cbb2116b3c45caa60d"
+hash = "1afba5506b0a1b1e18fc6aa5caf57e9546325b0812266b1a8fa68c8337e83c2d"
 metafile = true
 
 [[files]]
@@ -96,6 +125,11 @@ metafile = true
 [[files]]
 file = "mods/debugify.pw.toml"
 hash = "78773495609b64dd539a2db03395128f206b75f3fd48922e803213fb5698e69f"
+metafile = true
+
+[[files]]
+file = "mods/drippy-loading-screen.pw.toml"
+hash = "0aeb91aea4a946c4764296dd3f5bb891899e763bae8f6c19e9ff99120270d997"
 metafile = true
 
 [[files]]
@@ -130,17 +164,22 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "8623809fe6a60aa6b9ae6358bf2796742847e8641e1cc27bc3886484125ed6be"
+hash = "dbfc484ebc80a9b76e1fd95c89f9a63d702ee9eaa7051beaf1d609360afc2ef6"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "337d97b990f76c91584b12600651ae7bd47a0824e45070b3d9330b0922149fc0"
+hash = "9d37d326d9557fdd25c97d72ac1bbd1e74c524aa5dca437a91d0de645dff6545"
 metafile = true
 
 [[files]]
 file = "mods/fabrishot.pw.toml"
 hash = "088bbf96fae96afc1e7fdca9b6f8dca98b3ae190a84be749de210454696d7835"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "8453ad8435649ba5fdfc4a1591fb131e5f17987d893433f36528b158617c82d3"
 metafile = true
 
 [[files]]
@@ -174,8 +213,8 @@ hash = "51fa2c64e9cf2d5558a2f1e575960a0a9f9f27f73486d0d679c2bc695eb11026"
 metafile = true
 
 [[files]]
-file = "mods/ixeris.pw.toml"
-hash = "4dad077c4f11e760a779afcfc6d70faaee814978367a27e016d5620279241902"
+file = "mods/konkrete.pw.toml"
+hash = "8ba3e0db33d4a59a2b2b78ca75f3312d117a722ccea52727a28326b440b2ab36"
 metafile = true
 
 [[files]]
@@ -195,12 +234,17 @@ metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "f70d8ec7c871ad284b1e155c7a8a8461edc00c7b1ddecec0c10f212f77911376"
+hash = "90d5603faf196b9c30274831dd042935311202a58baaa7c7e2e50df6198d85e3"
 metafile = true
 
 [[files]]
 file = "mods/malilib.pw.toml"
 hash = "131f57b021106646b1d243e94154092ba85dd70d5b8c698085fea0008570f46c"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "885444f9444eed0b2f71445d795a7a3462c5646edd1940468a791cc46a6626ec"
 metafile = true
 
 [[files]]
@@ -220,7 +264,7 @@ metafile = true
 
 [[files]]
 file = "mods/moreculling.pw.toml"
-hash = "94768827963a3c80fffa06fbbf9d1c2cbae436c1ef83074d01221f1259f7cf55"
+hash = "3cc0488195b6c6b8069e8b998db711f75829dc5e2385c45be17083ce86214303"
 metafile = true
 
 [[files]]
@@ -260,7 +304,7 @@ metafile = true
 
 [[files]]
 file = "mods/resourcify.pw.toml"
-hash = "b347f34e766d41c30223c28b79a48d750bad458a44644fd01b8e0b6f86cafaed"
+hash = "08505009cdc11e3c104bf7d1da0d452021eed8ee31f969dab700ac8d1c62206b"
 metafile = true
 
 [[files]]
@@ -309,13 +353,23 @@ hash = "e5278cc1dcda4fe789eaf05318fa5885f9f3412685f8ac231fe9a395409089e0"
 metafile = true
 
 [[files]]
+file = "mods/spark.pw.toml"
+hash = "fbe51395401ce68d9933a65fbcb4ed8cda82ac88d4afd79a5740116114d15949"
+metafile = true
+
+[[files]]
+file = "mods/spiffyhud.pw.toml"
+hash = "f9faba5133fd16ecfebc029e9e06ddc22b4941563d65610ef07161fb84efb5a4"
+metafile = true
+
+[[files]]
 file = "mods/tweakeroo.pw.toml"
 hash = "6557d217f2ec39850a73945d0d3cdd037b631f87342ecf48c0e921d7e44e44af"
 metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "51a17d028bf0d35c66d269185a63ea4adc968f60727454d0f8ed3ef2138f8612"
+hash = "67866b7484801e784c42ecd443ebf6a29640fe796feec91c248def2642aec952"
 metafile = true
 
 [[files]]
@@ -329,5 +383,5 @@ hash = "dcb1f49cea3a96b09266861c27fb0126fe962cd1d69d8ed5b8f186671f996b72"
 
 [[files]]
 file = "resourcepacks/chat-reporting-helper.pw.toml"
-hash = "3819eca29d5a6fb7f5bf25ae15b4fb454ac3c2476f5271ad9507c9cec533773d"
+hash = "b7c0b200e89a3681db1fa4bce319536d639305b829ce8be966963704e676b739"
 metafile = true
